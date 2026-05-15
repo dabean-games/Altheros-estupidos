@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PF2 - Tablas de Referencia</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Pathfinder 2e - Tablas de Referencia</h1>
+    </header>
+    <div class="containerCenter">
+        <img src="./images/calendario.png">
+    </div><br>
+    <nav class="tabs">
+        <button class="tab-button active" data-tab="general">General</button>
+        <button class="tab-button" data-tab="acciones">Acciones</button>
+        <button class="tab-button" data-tab="maniobras">Maniobras de combate</button>
+        <button class="tab-button" data-tab="estadosResumen">Estados (Resumen)</button>
+    </nav>
+    <main>
+        <section id="general" class="tab-content active">
+            <div class="table-container">
+                <div class="columns">
+                    <div class="bigCard">
+                        <table>
+                            <tr>
+                                <td colspan="2" style="text-align: center;">Rangos de éxito</td>
+                            </tr>
+                            <tr>
+                                <td class="critico">Exito crítico</td>
+                                <td>Ocurre cuando sacas 10 o más sobre la CD de la tirada.</td>
+                            </tr>
+                            <tr>
+                                <td class="exito">Exito</td>
+                                <td>Ocurre cuando sacas entre la CD requirida y 9 por encima.</td>
+                            </tr>
+                            <tr>
+                                <td class="fallo">Fallo </td>
+                                <td>Ocurre cuando sacas entre 1 menos de la CD requerida y 9 menos.</td>
+                            </tr>
+                            <tr>
+                                <td class="fallo-critico">Fallo crítico</td>
+                                <td>Ocurre cuando sacas menos 10 o menos de la CD requerida</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="bigCard">
+                        <table>
+                            <tr>
+                                <td colspan="2" style="text-align: center;">Cobertura</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" style="text-align: center;">Dibuja una linea desde el centro del atacante al centro del objetivo.</td>
+                            </tr>
+                            <tr>
+                                <td>Cobertura menor</td>
+                                <td>+1 CA si la linea pasa por criaturas pero no objetos.</td>
+                            </tr>
+                            <tr>
+                                <td>Cobertura</td>
+                                <td>+2 CA,salvación de reflejos, y sigilo para esconderse o movimiento furtivo.Puedes usar Ponerse a cubierto para mejorar a cobertura mayor.</td>
+                            </tr>
+                            <tr>
+                                <td>Cobertura mayor</td>
+                                <td>Como cobertura, pero +4</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="bigCard">
+                        <table>
+                            <tr>
+                                <td colspan="2" style="text-align: center;">Detección de criaturas</td>
+                            </tr>
+                            <tr>
+                                <td>Observado</td>
+                                <td>Sabes donde está y la puedes designar como objetivo normalmente.</td>
+                            </tr>
+                            <tr>
+                                <td>Oculto</td>
+                                <td>Haz una prueba plana de 5 CD para poder designar como objetivo a la criatura.</td>
+                            </tr>
+                            <tr>
+                                <td>Escondido</td>
+                                <td>Sabes en que espacio está la criatura, pero estás desprevenido contra ella. <br> Haz una prueba plana de 11 CD para poder designar como objetivo a la criatura.</td>
+                            </tr>
+                            <tr>
+                                <td>No detectado</td>
+                                <td>No sabes donde está la criatura, estás desprevenido contra ella.<br> No la puedes designar como objetico.</td>
+                            </tr>
+                            <tr>
+                                <td>Inadvertido</td>
+                                <td>No sabes ni que hay una criatura.</td>
+                            </tr>
+                            <tr>
+                                <td>Invisible</td>
+                                <td>Está no detectada para todos. No puede llegar a ser "observada" si no es por medios de magía o capacidades especiales.</td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="acciones" class="tab-content ">
+            <div class="table-container">
+                <div class="containerCenter" style="padding-bottom: 5px;">
+                    Cada turno tienes tres acciónes y una reacción
+                </div>
+                <table style="width: 100%; margin-bottom: 10px;">
+                    <tr>
+                        <td rowspan="5" style="text-align: center; vertical-align: middle;">Leyenda</td>
+                        <td>◆ 1 acción</td>
+                        <td>◆◆ 2 acciones</td>
+                        <td>◆◆◆ 3 acciones</td>
+                        <td>◇ Acción gratuita</td>
+                        <td>⟳ Reacción</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <sup>A</sup> Ataque
+                        </td>
+                        <td>
+                            <sup>Au</sup> Auditivo
+                        </td>
+                        <td>
+                            <sup>C</sup> Concentración
+                        </td>
+                        <td>
+                            <sup>D</sup> Tiempo libre
+                        </td>
+                        <td>
+                            <sup>De</sup> Detección
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <sup>E</sup> Exploración
+                        </td>
+                        <td>
+                            <sup>Em</sup> Emoción
+                        </td>
+                        <td>
+                            <sup>F</sup> Miedo
+                        </td>
+                        <td>
+                            <sup>Fo</sup> Fortuna
+                        </td>
+                        <td>
+                            <sup>H</sup> Curación
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <sup>L</sup> Lingüístico
+                        </td>
+                        <td>
+                            <sup>M</sup> Movimiento
+                        </td>
+                        <td>
+                            <sup>Ma</sup> Manipulación
+                        </td>
+                        <td>
+                            <sup>Me</sup> Mental
+                        </td>
+                        <td>
+                            <sup>S</sup> Secreto
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <sup>T</sup> Entrenada
+                        </td>
+                        <td>
+                            <sup>V</sup> Visual
+                        </td>
+                    </tr>
+
+
+
+                </table>
+                <div class="columns">
+                    <div class="bigCard">
+                        <table>
+                            <tr>
+                                <td colspan="2">Acciones Basicas (Comunes)</td>
+                            </tr>
+                            <tr>
+                                <td>Zancada <sup>M</sup> ◆</td>
+                                <td>Te mueves hasta tu Velocidad</td>
+                            </tr>
+                            <tr>
+                                <td>Golpe <sup> A </sup>◆</td>
+                                <td>Atacas con un arma que empuñas o con un ataque sin armas.</td>
+                            </tr>
+                            <tr>
+                                <td>Lanzar hechizo ◆/◆◆/◆◆◆/◇/⟳</td>
+                                <td>Lanzas un hechizo que tengas preparado, o esté en tu repertorio.</td>
+                            </tr>
+                            <tr>
+                                <td>Paso <sup>M</sup> ◆</td>
+                                <td>Te mueves cuidadosamente 5 pies sin desatar acciones basadas en el movimiento.</td>
+                            </tr>
+                            <tr>
+                                <td>Interactuar ◆</td>
+                                <td>
+                                    <div class="contaninerFlex">
+                                        <div style="width: 50%;">
+                                            <ul>
+                                                <li>Sacar, guardar o intercambiar un objeto.</li>
+                                                <li>Recoger un objeto del suelo.</li>
+                                                <li>Entregar o coger un objeto que sostiene una criatura dispuesta.</li>
+                                            </ul>
+                                        </div>
+                                        <div style="width: 50%;">
+                                            <ul>
+                                                <li>Quitar un escudo.</li>
+                                                <li>Cambiar de agarre.</li>
+                                                <li>Recuperar un objeto guardado.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Alzar escudo ◆</td>
+                                <td>Te cubres con el escudo para ganar su bonus a la CA.</td>
+                            </tr>
+                            <tr>
+                                <td>Soltar <sup>Ma</sup> ◇</td>
+                                <td>Sueltas algo que tengas sujeto sin disparar reacciones.</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="bigCard">
+                        <table>
+                            <tr>
+                                <td colspan="2">Acciones Basicas (Raras)</td>
+                            </tr>
+                            <tr>
+                                <td>Activar objeto ◆/◆◆/◆◆◆/◇/⟳</td>
+                                <td>Invocas el efecto de un objeto activandolo correctamente.</td>
+                            </tr>
+                            <tr>
+                                <td>Ayudar ◆+⟳</td>
+                                <td>Gastas una accción en prepararte para ayudar, despuesa usa la reacción para ayudar a tu aliado en la tarea.<br>(Tirada vs CD 15, normalmente)</td>
+                            </tr>
+                            <tr>
+                                <td>Retrasar ◇</td>
+                                <td>Cambias permanentemente tu iniciativa a una nueva posición en el orden. No puedes usar reacciones hasta que vuelves a tu turno. </td>
+                            </tr>
+                            <tr>
+                                <td>Disipar <sup>C</sup> ◆</td>
+                                <td>Acabas con un efecto que indica que puedes disiparlo.</td>
+                            </tr>
+                            <tr>
+                                <td>(Des)Montar ◆</td>
+                                <td>
+                                    Te montas o desmontas de una criatura adyacente.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Preparar <sup>C</sup> ◆◆</td>
+                                <td>Preparar para realizar una acción o una acción gratuita con un disparador en concreto.
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Ponerse a cubierto ◆</td>
+                                <td>Ganas cobertura normal<br>
+                                    <i>(+2 CA/Reflejos contra areas de efecto/Sigilo para esconderse, moverte
+                                        furtivamente)</i>
+                                    <br>Si tuvieras cobertura normal, usa esta acción para incrementarla to cobertura mayor.
+                                    <br><i>(+4 CA/Reflejos contra areas de efecto/Sigilo para esconderse, moverte
+                                        furtivamente)</i>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div class="bigCard">
+                        <table>
+                            <tr>
+                                <td colspan="3">Acciones Habilidades</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="4">Acrobacias</td>
+                                <td>Equilibrio <sup>M</sup>◆</td>
+                                <td>Cruzas una superficie estracha o terreno desigual.<br>
+                                    <i>(vs CD Equilibrio)</i>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    Pasar haciendo acrobacias<sup>M</sup>◆
+                                </td>
+                                <td>
+                                    <div class="tooltip">Das una zancada hasta tu velocidad a través del espacio de un enemigo
+                                        <br>
+                                        <i>(vs CD Reflejos)</i>
+                                        <span class="tooltiptextDerecha">
+                                            <div class="grados">
+                                                <div class="seccion">
+                                                    <span class="exito">Éxito:</span>
+                                        <span class="texto"> Atraviesas el espacio del enemigo, tratando las
+                                                        casillas del mismo como terreno difícil (cada 5 pies cuestan 10
+                                                        pies
+                                                        de movimiento
+                                                        [1,5 y 3 m respectivamente]). Si no tienes suficiente Velocidad
+                                                        para
+                                                        moverte todo el recorrido a través de su espacio, obtienes el
+                                                        mismo
+                                                        efecto que un fallo</span>
+                                    </div>
+
+                                    <div class="seccion">
+                                        <span class="fallo">Fallo:</span>
+                                        <span class="texto"> Tu movimiento se acaba y desencadenas
+                                                        reacciones
+                                                        como si hubieras salido de la casilla en la que
+                                                        empezaste.</span>
+                                    </div>
+                    </div>
+                    </span>
+                </div>
+                </td>
+                </tr>
+                <tr>
+                    <td>Escurrirse <sup>T,M</sup>◆</td>
+                    <td>Te contorsionas para escurrirte a traves de un espacio tan pequeño que apenas puedas encajar en el.<br>
+                        <i>(vs CD Escurrirse)</i>
+                        <i>Entrenado: un espacio en el que apenas caben tus hombros</i>
+                        <i>Maestro: un espacio en el que apenas cabe tu cabeza</i>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Maniobrar en vuelo <sup>M</sup>◆</td>
+                    <td>Intentas una maniobra dificil.<br>
+                        <i>Requiere velocidad de vuelo</i>
+                    </td>
+                </tr>
+                <!--ejemplo>
+                            <tr>
+                                <td>Lanzar hechizo ◆/◆◆/◆◆◆/◇/⟳ <sup>C</sup></td>
+                                <td>Lanzas un hechizo que tengas preparado, o esté en tu repertorio.</td>
+                            </tr>-->
+                <tr>
+                    <td rowspan="2">Atletismo</td>
+                    <td>Salto de altura ◆◆</td>
+                    <td>
+                        <div class="tooltip">Das una Zancada y después haces una prueba de Atletismo CD 30 para saltar en vertical. Si tu Zancada no es de por lo menos 10 pies (3 m), fallas automáticamente. Esta CD podrá aumentar o disminuir debido a la situación, a discreción
+                            del DJ
+
+                            <span class="tooltiptextDerecha">
+                                            <div class="grados">
+                                                <div class="seccion">
+                                                    <span class="crítico">Éxito crítico:</span>
+                            <span class="texto"> Saltas hasta 8 pies (2,4 m) verticalmente y 10
+                                                        pies (3 m)
+                                                        horizontalmente</span>
+                        </div>
+                        <div class="seccion">
+                            <span class="exito">Éxito:</span>
+                            <span class="texto"> Saltas hasta 5 pies (1,5 m) verticalmente y 5
+                                                        pies (1,5 m) horizontalmente</span>
+                        </div>
+
+                        <div class="seccion">
+                            <span class="fallo">Fallo:</span>
+                            <span class="texto"> Saltas normalmente</span>
+                        </div>
+
+                        <div class="seccion">
+                            <span class="fallo-critico">Fallo crítico:</span>
+                            <span class="texto"> Caes tumbado en tu espacio</span>
+                        </div>
+            </div>
+            </span>
+            </div>
+            </td>
+            </tr>
+            <tr>
+                <td>Salto de lon gitud ◆◆</td>
+                <td>
+                    <div class="tooltip">Das una Zancada y después haces una prueba de Atletismo CD 15 para dar un Salto de longitud en la dirección en la que das la Zancada. Si tu Zancada no es de por lo menos 10 pies (3 m), fallas automáticamente la prueba. El DJ puede
+                        aumentar o disminuir esta CD dependiendo de la situación
+
+
+                        <span class="tooltiptextDerecha">
+                                            <div class="grados">
+                                                <div class="seccion">
+                                                    <span class="exito">Éxito:</span>
+                        <span class="texto"> Saltas hasta una distancia igual al resultado
+                                                        de tu prueba redondeado hacia abajo hasta los 5 pies (1,5 m) más
+                                                        próximos. No puedes
+                                                        saltar más lejos que tu Velocidad terrestre</span>
+                    </div>
+
+                    <div class="seccion">
+                        <span class="fallo">Fallo:</span>
+                        <span class="texto"> Das un salto de longitud normal</span>
+                    </div>
+
+                    <div class="seccion">
+                        <span class="fallo-critico">Fallo crítico:</span>
+                        <span class="texto"> Das un Salto de longitud normal, pero después
+                                                        caes y acabas tumbado</span>
+                    </div>
+                    </div>
+                    </span>
+                    </div>
+                </td>
+            </tr>
+            </table>
+            </div>
+            <div class="bigCard">
+                <table>
+                    <tr>
+                        <td colspan="2">Acciones Basicas (Circustanciales)</td>
+                    </tr>
+                    <tr>
+                        <td>Agarrarse a saliente <sup>Ma</sup> ⟳</td>
+                        <td>Intentas cogerte a un saliente para parar la caida.<br><i>(Acrobacias/Reflejos vs CD
+                                        15, normalmente)</i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Averiguar intenciones <sup>C,S</sup> ◆◆</td>
+                        <td>Puedes examinar un área en busca de signos de criaturas o de objetos, posiblemente incluyendo puertas secretas o peligros.<br><i>(Percepcion vs Sigilo)</i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Buscar <sup>C,S</sup> ◆◆</td>
+                        <td>Puedes examinar un área en busca de signos de criaturas o de objetos, posiblemente incluyendo puertas secretas o peligros.<br><i>(Percepcion vs Sigilo)</i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Desviar la mirada ◆</td>
+                        <td>Ganas un bonus a las salvaciones contra aptitudes visuales que requieran que mires a una criatura o un objeto, hasta el inicio de tu siguiente turno.(+2 bonus circustancial)
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Detener una caida ◆</td>
+                        <td>Si puedes volar, intenta ralentizar la caida<br><i>(Acrobacias/Reflejos vs CD 15,
+                                        normalmente)</i>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Excavar <sup>M</sup> ◆</td>
+                        <td>Excavas a través de tierra, arena u otro terreno similar, una distancia no superior a tu velocidad de excavar.</td>
+                    </tr>
+                    <tr>
+                        <td>Gatear <sup>M</sup> ◆</td>
+                        <td>Te mueves 5 pies (1,5 m) gateando y continúas tumbado.</td>
+                    </tr>
+                    <tr>
+                        <td>Huir <sup>A</sup> ◆</td>
+                        <td>
+                            <div class="tooltip">
+
+                                <span class="tooltiptextIzquierda">
+                                            <div class="grados">
+                                                <div class="seccion">
+                                                    <span class="critico">Exito crítico</span>
+                                <span class="texto">Quedas libre y eliminas los estados agarrado,
+                                                        inmovilizado y restringido impuestos por el objetivo elegido. A
+                                                        continuación, puedes dar una Zancada de hasta 5 pies (1,5
+                                                        m)</span>
+                            </div>
+
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto">Quedas libre y eliminas los estados agarrado,
+                                                        inmovilizado y
+                                                        restringido impuestos por el objetivo elegido.</span>
+                            </div>
+
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo crítico:</span>
+                                <span class="texto"> No te liberas y no puedes volver a intentar
+                                                        Huir hasta
+                                                        tu siguiente turno.</span>
+                            </div>
+            </div>
+            </span>
+            Tratas de huir de haber sido agarrado, inmovilizado o neutralizado.
+            <br><i>(Ataque
+                                            sin arma/Acrobacias/Atletismo)</i>
+            </div>
+            </td>
+            </tr>
+            <tr>
+                <td>Levantarse<sup>M</sup> ◆</td>
+                <td>Te levantas estando tumbado.
+                </td>
+            </tr>
+            <tr>
+                <td>Preparar <sup>C</sup> ◆◆</td>
+                <td>Te preparas para utilizar una acción que tendrá lugar fuera de tu turno. Elige una acción individual o acción gratuita que puedes utilizar y designa un desencadenante. A continuación se acaba tu turno.
+                </td>
+            </tr>
+            <tr>
+                <td>Salto <sup>M</sup> ◆</td>
+                <td>
+                    <ul>
+                        <li>Saltas horizontalmente hasta 10 pies, 15 si tu velocidad es por lo menos 30 pies.
+                        </li>
+                        <li>Saltas verticalmente hasta 3 pies y hasta 5 pies horizontalmente</li>
+                    </ul>
+                    Si se salta mas requiere prueba de Atletismo.
+                </td>
+            </tr>
+            <tr>
+                <td>Señalar <sup>Au, Ma, V</sup> ◆</td>
+                <td>Indicas a uno o más de tus aliados dónde está una criatura a la que puedes ver, haciendo gestos en una dirección y describiendo verbalmente la distancia.
+                </td>
+            </tr>
+            <tr>
+                <td>Tumbarse <sup>M</sup> ◆</td>
+                <td>Te dejas caer al suelo</td>
+            </tr>
+            </table>
+            </div>
+            <div class="bigCard">
+                <table>
+                    <tr>
+                        <td colspan="2">Puntos de héroe</td>
+                    </tr>
+                    <tr>
+                        <td>Repetir tirada <sup>Fo</sup></td>
+                        <td>Gastas un punto de héroe para repetir una tirada. Debes usar el nuevo resultado</td>
+                    </tr>
+                    <tr>
+                        <td>Recuperación heroica</td>
+                        <td>Gastas todos tus puntos de héroe (minimo 1) para perder el estado moribundo. Te estabilizas a 0 HP.<br>No sufres ni aumentas el estado herido</td>
+                    </tr>
+                </table>
+            </div>
+            </div>
+        </section>
+
+        <section id="maniobras" class="tab-content">
+            <div class="table-container">
+                <div class="columns">
+                    <div class="bigCard">
+                        <div class="seccion titulo">Derribar ◆</div>
+                        <div class="seccion rasgos">[Ataque]</div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="requisito">Requisito: tener por lo menos una mano libre. El objetivo no puede ser una más de una categoría de tamaño mayor que tu.
+                        </div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="seccion descripcion">
+                            Tratas de tirar al suelo a una criatura. Haz una prueba de Atletismo contra la CD de Reflejos del objetivo.
+                        </div>
+                        <div class="grados">
+                            <div class="seccion">
+                                <span class="critico">Éxito Crítico:</span>
+                                <span class="texto"> El objetivo cae al suelo, queda tumbado y sufre 1d6 daño
+                                    contundente</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto"> El objetivo cae al suelo y queda tumbado</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo Crítico:</span>
+                                <span class="texto"> Pierdes el equilibrio, caes y acabas tumbado.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bigCard">
+                        <div class="seccion titulo">Desarmar ◆</div>
+                        <div class="seccion rasgos">[Ataque]</div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="requisito">Requisito: tener por lo menos una mano libre.El objetivo no puede ser una más de una categoría de tamaño mayor que tu.
+                        </div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="seccion descripcion">
+                            Tratas de desalojar un objeto del agarre de una criatura. Haz una prueba de Atletismo contra la CD de Reflejos del objetivo
+                        </div>
+                        <div class="grados">
+                            <div class="seccion">
+                                <span class="critico">Éxito Crítico:</span>
+                                <span class="texto"> Desalojas el objeto del agarre del objetivo. Cae al suelo
+                                    en el espacio de éste.</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto"> Debilitas el agarre del objetivo sobre el objeto. Intentos
+                                    posteriores de Desarmar al objetivo de dicho objeto obtienen un
+                                    bonificador +2 por circunstancia y el objetivo sufre un penalizador -2 por
+                                    circunstancia a los ataques con el objeto u otras
+                                    pruebas que requieren un agarre firme del mismo. La criatura
+                                    puede acabar con el efecto Interactuando para cambiar su agarre sobre el objeto; de
+                                    lo contrario, dura mientras la criatura
+                                    empuña el mismo</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo Crítico:</span>
+                                <span class="texto"> Pierdes el equilibrio y quedas desprevenido hasta el inicio de tu
+                                    siguiente turno.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bigCard">
+                        <div class="seccion titulo">Empujar ◆</div>
+                        <div class="seccion rasgos">[Ataque]</div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="requisito">Requisito: tener por lo menos una mano libre. El objetivo no puede ser una más de una categoría de tamaño mayor que tu.
+                        </div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="seccion descripcion">
+                            Apartas de ti a una criatura de un empujón. Haz una prueba de Atletismo contra la CD de Fortaleza de tu objetivo.
+                        </div>
+                        <div class="grados">
+                            <div class="seccion">
+                                <span class="critico">Éxito Crítico:</span>
+                                <span class="texto"> Apartas de ti a tu objetivo hasta 10 pies (3 m). Después
+                                    puedes dar una Zancada, pero debes mover la misma distancia y en
+                                    la misma dirección</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto"> Apartas de ti a tu objetivo hasta 5 pies (1,5 m). Después puedes
+                                    dar una Zancada, pero debes mover la misma distancia y en la misma dirección</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo Crítico:</span>
+                                <span class="texto"> Pierdes el equilibrio, caes y acabas tumbado.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bigCard">
+                        <div class="seccion titulo">Presa ◆</div>
+                        <div class="seccion rasgos">[Ataque]</div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="requisito">Requisito: tener por lo menos una mano libre. El objetivo no puede ser una más de una categoría de tamaño mayor que tu.
+                        </div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="seccion descripcion">
+                            Pretendes apresar a una criatura u objeto con la mano libre. Haz una prueba de Atletismo contra la CD de Fortaleza del objetivo. Puedes hacer una Presa a un objetivo que ya has apresado o neutralizado sin tener una mano libre.
+                        </div>
+                        <div class="grados">
+                            <div class="seccion">
+                                <span class="critico">Éxito Crítico:</span>
+                                <span class="texto"> Tu objetivo queda neutralizado hasta el final de tu siguiente turno
+                                    si no te mueves o tu objetivo Huye</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto"> Tu objetivo queda agarrado hasta el final de tu siguiente turno
+                                    si no te mueves o tu objetivo Huye.</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="fallo">Fallo:</span>
+                                <span class="texto"> No consigues agarrar a tu objetivo. Si ya tenías a tu objetivo
+                                    agarrado o neutralizado utilizando una Presa, dichos estados sobre la criatura se
+                                    acaban.</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo Crítico:</span>
+                                <span class="texto"> Si ya tenías al objetivo agarrado o neutralizado, se suelta. Tu
+                                    objetivo puede, o bien agarrarte, como si hubiera tenido
+                                    éxito en utilizar contra ti la acción de Presa, o bien obligarte a
+                                    caer tumbado.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bigCard">
+                        <div class="seccion titulo">Reposicionar ◆</div>
+                        <div class="seccion rasgos">[Ataque]</div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="requisito">Requisito: tener por lo menos una mano libre o estar apresando o neutralizando al objetivo.El objetivo no puede ser una más de una categoría de tamaño mayor que tu.
+                        </div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="seccion descripcion">
+                            Mueves a la fuerza una criatura u objeto. Haz una prueba de Atletismo contra la CD de Fortaleza del objetivo.
+                        </div>
+                        <div class="grados">
+                            <div class="seccion">
+                                <span class="critico">Éxito Crítico:</span>
+                                <span class="texto"> Mueves la criatura hasta 10 pies (3 m). Debe permanecer
+                                    dentro de tu alcance durante este movimiento y no puedes hacer
+                                    que mueva contra un obstáculo o a través del mismo.</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto"> Mueves la criatura hasta 5 pies (1,5 m). Debe permanecer dentro
+                                    de tu alcance durante este movimiento y no puedes hacer que mueva contra un
+                                    obstáculo o a través del mismo.</span>
+                            </div>
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo Crítico:</span>
+                                <span class="texto"> El objetivo puede moverte hasta 5 pies (1,5 m) como si te
+                                    hubiera reposicionado a ti con éxito.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="estadosResumen" class="tab-content">
+            <div class="contaninerFlex">
+                <div class="card">
+                    <div class="seccion titulo">ACELERADO</div>
+                    <div class="seccion descripcion">
+                        Al inicio de tu turno ganas 1 acción adicional.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">Agarrado</div>
+                    <div class="seccion descripcion">
+                        Estás siendo agarrado por algo o alguien que limita tu movimiento y tus acciones. Tienes los estados Desprevenido e Inmovilizado mientras estés agarrado.
+                        <br> Si intentas hacer una acción con la etiqueta [Manipular], debes superar una tirada simple DC 5 o perder la acción.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">ANONADADO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Tu mente y raciocinio están nublados. Sufres un penalizador a las tiradas y CDs de Inteligencia, Sabiduría y Carisma igual al valor de Atontado.<br> Si intentas lanzar un hechizo, debes superar una tirada simple contra CD 5 o perder
+                        el hechizo.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">ASUSTADO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        El pánico te atenaza y te impide actuar con determinación. Sufres un penalizador igual al valor de este estado a todas las tiradas y CDs.<br> A menos que se indique lo contrario, el valor de Asustado se reduce en 1 al final de
+                        tu turno.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">ATURDIDO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Al inicio de tu turno pierdes un número de acciones igual al valor de Aturdido (no mayor al número máximo de acciones que tenías), y reduces el valor de Aturdido en ese mismo número.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">CEGADO</div>
+                    <div>No puedes ver nada. Moverte por terreno normal cuenta como terreno difícil. No puedes detectar nada usando tu visión, fallando críticamente todas las tiradas de Percepción que usen la visión.
+                        <br> Si la vista es tu único sentido preciso, sufres un penalizador de -4 a las pruebas de percepcion.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">CONDENADO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Una poderosa fuerza ha perturbado tu alma, atrayéndola peligrosamente hacia la muerte. El valor máximo de Moribundo al que mueres se reduce en la misma cantidad que el valor de Condenado.
+                        <br> Si tu valor máximo de Moribundo llega a 0, mueres en ese mismo momento.<br> Cuando mueres, el valor de Condenado se reduce a 0.
+                        <br> Cuando usas la acción Descansar y duermes durante toda la noche, el valor de Condenado se reduce en 1.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">CONFUNDIDO</div>
+                    <div class="seccion descripcion">
+                        No sabes quienes son tus aliados y quienes tus enemigos. Además, no puedes usar las acciones Retrasar Turno ni Anticiparse, como tampoco puedes usar Reacciones.<br> Atacas indiscriminadamente a objetivos aleatorios (decididos por
+                        el DM). Si no hay nadie cerca, te haces objetivo a ti mismo (éxito automático, sin críticos).
+                        <br> Cada vez que recibas daño de un ataque o hechizo puedes hacer una tirada simple contra CD 11 para recuperarte de este estado.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">Controlado</div>
+                    <div class="seccion descripcion">
+                        Alguien o algo externo a ti controla tus movimientos, decidiendo qué acciones llevas a cabo durante tu turno.<br> El controlador no debe gastar sus acciones para hacerte realizar las tuyas
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">DEBILITADO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Tu capacidad física se ha visto reducida.Sufres un penalizador igual al valor del estado a las tiradasy CD basadas en fuerza, incluyendo ataques cuerpo a cuerpo basadas en fuerza, daño basado en fuerza y pruebas de atletismo.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">DESLUMBRADO</div>
+                    <div class="seccion descripcion">
+                        Tus ojos están incapacitados debido a una sobreexposición. Si la visión es tu sentido principal, el resto de las criaturas y objetos se consideran ocultos para ti.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">DESPREVENIDO</div>
+                    <div class="seccion descripcion">
+                        No estás en condiciones para defenderte de posibles ataques, por lo que es más fácil que te golpeen. Sufres un penalizador de -2 a la CA.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">DRENADO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Cuando una criatura o efecto te drena sangre o fuerza vital, tu salud se resiente. Sufres un penalizador a las tiradas de Constitución, como las salvaciones de Fortaleza, igual al valor de Drenado.
+                        <br> También pierdes una cantidad de PG igual al valor de Drenado (esta pérdida no se considera sufrir daño).<br> Cuando Descansas durante toda una noche, el valor de Drenado disminuye en 1.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">ENSORDECIDO</div>
+                    <div class="seccion descripcion">
+                        No puedes oír nada. Fallas críticamente todas las tiradas de Percepción que requieran del oído, y sufres un penalizador de -2 a las tiradas de Percepción para determinar la iniciativa u otras tiradas que se apoyen en el oído además de otros sentidos.<br>                        Si realizas una acción con la etiqueta
+                        <div class="seccion rasgos" style="display: inline;">
+                            [Auditivo]</div>, debes superar una tirada simple contra CD 5 o fallar automáticamente la acción.
+                        <br> Eres inmune a efectos con la etiqueta
+                        <div class="seccion rasgos" style="display: inline;">
+                            [Auditivo]</div>.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">FASCINADO</div>
+                    <div class="seccion descripcion">
+                        Te sientes forzado a centrar tu atención en algo específico y dejas de prestar atención a todo lo demás.<br> Sufres un penalizador de -2 a las tiradas de Percepción y tiradas de habilidad, y no puedes usar acciones con la etiqueta
+                        <div class="seccion rasgos" style="display: inline;">
+                            [Concentración]</div>, a menos que hagan objetivo a la fuente de tu fascinación.<br>Este estado termina si una criatura hace algo hostil hacia ti o alguno de tus aliados.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">Fatigado</div>
+                    <div class="seccion descripcion">
+                        Estás cansado y no rindes como de costumbre.<br> Sufres un penalizador de -1 a la CA y las tiradas de salvación.
+                        <br> Durante el Modo Exploración, no puedes realizar ninguna actividad de exploración.<br> Pierdes este estado tras descansar durante toda una noche.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">HERIDO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Estás seriamente herido, lo que te acerca a la tumba. Si ganas la Moribundo mientras estás Herido, aumenta el valor de Moribundo igual al valor de Herido.<br> El valor de Herido disminuye cuando se usa la acción Curar Heridas o
+                        cuando recuperas PG por algún motivo.<br> Si recuperas todos los PG perdidos y descansas durante 10 minutos, reduces por completo el valor de Herido.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">HUYENDO</div>
+                    <div class="seccion descripcion">
+                        Te ves forzado a huir de la fuente de tu terror, normalmente como efecto del miedo que sientes.
+                        <br> Durante tu turno empleados todas tus acciones para alejarte de aquello que temes.
+                        <br>No puedes usar las acciones Retrasar Turno ni Anticiparse mientras estés huyendo.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">INCONSCIENTE</div>
+                    <div class="seccion descripcion tooltip">
+
+                        <span class="tooltiptextIzquierda">Si estás inconsciente debido a estar moribundo, no puedes
+                            despertar mientras estás a 0 Puntos de Golpe. Si se te devuelve
+                            a 1 Punto de Golpe o más, pierdes los estados moribundo e inconsciente y puedes actuar
+                            normalmente en tu siguiente turno.
+                            <br>
+                            Si estás inconsciente y a 0 Puntos de Golpe, pero no moribundo,
+                            vuelves a 1 Punto de Golpe y despiertas una vez ha pasado el tiempo suficiente. El DJ es
+                            quien determina cuánto tiempo permaneces
+                            inconsciente, desde un mínimo de 10 minutos hasta varias horas.
+                            Si te curan, pierdes el estado inconsciente y puedes actuar normalmente en tu siguiente
+                            turno.
+                            <br>
+                            Si estás inconsciente y tienes más de 1 Punto de Golpe (tí-
+                            picamente porque estás dormido o inconsciente debido a un
+                            efecto), despiertas de una de las siguientes formas.
+                            <table>
+                                <tr>
+                                    <td>• Sufres daño, aunque si el daño te reduce a 0 Puntos de
+                                        Golpe, quedas inconsciente y sufres el estado moribundo
+                                        de la forma normal.</td>
+                                </tr>
+                                <tr>
+                                    <td>• Recibes curación, diferente a la natural que obtienes
+                                        del descanso.</td>
+                                </tr>
+                                <tr>
+                                    <td>• Alguien te mueve para despertarte mediante una acción
+                                        de Interactuar.</td>
+                                </tr>
+                                <tr>
+                                    <td>• Hay mucho ruido a tu alrededor que podría despertarte.
+                                        Al inicio de tu turno, haces automáticamente una prueba
+                                        de Percepción contra la CD del ruido (o contra una CD
+                                        menor si hay más de un ruido), despertando si tienes éxito.
+                                        Si hay criaturas intentando no hacer ruido a tu alrededor,
+                                        esta prueba de Percepción utiliza su CD de Sigilo. Algunos
+                                        efectos te hacen dormir de forma tan profunda que no
+                                        permiten esta prueba de Percepción.</td>
+                                </tr>
+                                <tr>
+                                    <td>• Si simplemente estás dormido el DJ decide que te
+                                        despiertas, o bien porque has tenido una noche de
+                                        sueño reparador, o bien porque algo ha interrumpido tu descanso.</td>
+                                </tr>
+                            </table>
+                        </span> Estás dormido o has perdido el conocimiento. No puedes realizar acciones y tienes un penalizador de -4 a la CA, Percepción y salvaciones de Reflejos. Además, tienes los estados Cegado y Desprevenido.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">INDISPUESTO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Te encuentras mal y sufres un penalizador a tus tiradas y CDs igual al valor de Indispuesto.<br> Mientras estás Indispuesto, no puedes tomar pociones ni elixires por voluntad propia (te dan arcadas y vomitas).<br> Según la enfermedad,
+                        realizarás una tirada de Fortaleza contra la CD de la enfermedad. Si es un éxito, el valor de Indispuesto se reduce en 1, o si es un éxito crítico en 2.</div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">INMOVILIZADO</div>
+                    <div class="seccion descripcion">
+                        No puedes usar acciones con la etiqueta
+                        <div class="seccion rasgos" style="display: inline;">
+                            [Movimiento]</div>. Si una fuerza externa intenta moverte de tu lugar, tiene que superar una tirada contra la CD de Fortaleza del efecto que te mantiene inmovilizado.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">LENTIFICADO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Tienes menos acciones durante tu turno, reduciendo el número de acciones ganadas al inicio del tu turno igual al número de lentificado.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">MORIBUNDO</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Tienes un pie en la tumba. Mientras tengas esta condición, también estás Inconsciente.<br> El valor máximo de Moribundo es 4. Si llegas al valor máximo, mueres.<br> Cuando tienes este estado, al inicio de tu turno debes realizar
+                        una tirada simple contra CD igual a 10 + el valor de Moribundo.<br>
+                        <div class="grados">
+                            <div class="seccion">
+                                <span class="critico">Éxito Crítico:</span>
+                                <span class="texto"> Tu valor de Moribundo se reduce en 2.</span>
+                            </div>
+
+                            <div class="seccion">
+                                <span class="exito">Éxito:</span>
+                                <span class="texto"> Tu valor de Moribundo se reduce en 1.</span>
+
+                            </div>
+
+                            <div class="seccion">
+                                <span class="fallo">Fallo:</span>
+                                <span class="texto"> Tu valor de Moribundo aumenta en 1.</span>
+                            </div>
+
+                            <div class="seccion">
+                                <span class="fallo-critico">Fallo Crítico:</span>
+                                <span class="texto"> Tu valor de Moribundo aumenta en 2.</span>
+                            </div>
+                        </div>
+                        Se puede aumentar el valor de moribundo en los siguientes casos:<br> • Recibes daño, aumenta en 1.
+                        <br> • Recibes daño de un crítico, aumenta en 2.<br> Si consigues reducir el valor de Moribundo a 0, pierdes este estado, pero continúas Inconsciente. Si algún efecto te hace recuperar 1 PG, pierdes este estado y la de Inconsciente.
+                        <br>
+                        <hr style="border: 1px solid red; width: 100%;">
+                        <div class="nota">Nota: Siempre que pierdas el estado Moribundo, aumentas la de Herido en 1
+                        </div>
+                        <hr style="border: 1px solid red; width: 100%;">
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">PARALIZADO</div>
+                    <div class="seccion descripcion">
+                        Tu cuerpo no puede moverse un centímetro, aunque conservas tus sentidos. Tienes la condición Desprevenido y no puedes realizar acciones que requieran movimiento.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">PETRIFICADO</div>
+                    <div class="seccion descripcion">
+                        Te conviertes en piedra. No puedes actuar ni pensar y te conviertes en un objeto inanimado con una Carga del doble de tu carga normal (normalmente 12 para criaturas de tamaño Mediano y 6 para las de tamaño Pequeño), CA 9, Dureza 8 y la misma cantidad
+                        de PG que tenías cuando eras de carne.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">ROTO</div>
+                    <div class="seccion descripcion">
+                        Este estado afecta a los objetos cuyos PG han caído por debajo de su umbral de rotura. Un objeto Roto no puede ser usado con normalidad ni proporciona bonificadores, excepto en el caso de las armaduras, que ven reducido su bono a la CA según su tipo:
+                        ligera -1 CA, media -2 CA y pesada -3 CA.<br> Un objeto roto sí que sigue aplicando los penalizadores que aplicaría normalmente. </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">TORPE</div>
+                    <div class="seccion rasgos">[Rango]</div>
+                    <div class="seccion descripcion">
+                        Te mueves con torpeza e inexactitud. Obtienes un penalizador a las tiradas de Destreza y CDs, incluyendo la CA, la salvación de Reflejos, ataque a distancia y tiradas de habilidad, igual al rango de este estado.
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="seccion titulo">TUMBADO</div>
+                    <div class="seccion descripcion">
+                        Estás tumbado en el suelo. Estás Desprevenido y tienes un penalizador de -2 a las tiradas de ataque. Las únicas acciones de combates que puedes hacer son Arrastrarse y Levantarse.<br> Mientras estés tumbado puedes agazaparte para
+                        obtener cobertura contra ataques a distancia, aunque no tengas un objeto tras el que protegerte; obtienes +4 CA contra ataques a distancia </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./scripts/script.js"></script>
+</body>
+
+</html>
